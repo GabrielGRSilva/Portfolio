@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Gonçalves - Portfólio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme"> <!-- Tema escuro por padrão, como deveria ser em todo site -->
+
+    <!-- Menu -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#sobre" class="logo">GS<span>.</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#sobre" class="nav-link active">Sobre mim</a></li>
+                <li><a href="#formacao" class="nav-link">Formação</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <!-- Botão pra alternar tema claro/escuro -->
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar Tema" title="Alternar Tema Claro/Escuro">
+                    <span id="icon-sun" class="icon">☀️</span>
+                    <span id="icon-moon" class="icon hidden">🌙</span>
+                </button>
+                
+                <!-- Botão de menu para celular (3 risquinhos) -->
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- SEÇÃO: SOBRE MIM -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="greeting">Olá, eu sou</h2>
+                    <h1 class="name">Gabriel Gonçalves Ribeiro Silva</h1>
+                    <h3 class="role">Backend Dev | PHP | JS/TS | M.Ed. in Tech-Mediated Learning</h3>
+                    <p class="bio">
+                        Software Developer especializado em PHP, JS/TS, jQuery e outras ferramentas para construir aplicações e scripts eficientes. 
+                        Também sou Mestre em Educação Mediada por Tecnologias Digitais (PPGE-UFLA), permitindo que aborde projetos complexos com resolução de problemas metódica e estruturada.
+                    </p>
+                    <p class="bio">
+                        Meus anos de experiência como educador me garantem uma comunicação muito clara para decisões técnicas, bem como um compromisso profundo com a entrega de código confiável e rigorosamente testado. Meus hobbies incluem jogar videogames e discutir sobre tecnologia e, especialmente, IAs.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contato" class="btn btn-primary">Entrar em Contato</a>
+                        <a href="#portfolio" class="btn btn-secondary">Ver Trabalhos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: FORMAÇÃO -->
+        <section id="formacao" class="section">
+            <div class="container">
+                <h2 class="section-title"> <span class="highlight">Minha Formação</span></h2>
+                
+                <div class="timeline">
+                    <!-- Formação Acadêmica e Cursos -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card glass">
+                            <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                            <h4>Centro Universitário Internacional UNINTER</h4>
+                            <span class="date">2025 - 2027</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card glass">
+                            <h3>Computer Programming - Backend Path</h3>
+                            <h4>Boot.dev</h4>
+                            <span class="date">Abril de 2025 - Dezembro de 2025</span>
+                            <p>Curso de programação intensivo focado em estruturação backend e construção de projetos.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card glass">
+                            <h3>Pós Graduação em Educação 5.0</h3>
+                            <h4>Universidade Estadual Paulista Júlio de Mesquita Filho</h4>
+                            <span class="date">2021 - 2024</span>
+                            <p>Metodologias Ativas e Ensino Híbrido.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card glass">
+                            <h3>Mestrado em Educação Mediada por Tecnologias</h3>
+                            <h4>Universidade Federal de Lavras</h4>
+                            <span class="date">2017 - 2019</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-box card glass">
+                        <h3>Idiomas</h3>
+                        <ul class="skills-list">
+                            <li>Português <span class="badge">Nativo</span></li>
+                            <li>Inglês <span class="badge">Profissional Pleno (C2)</span></li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: PORTFÓLIO -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="highlight">Meu Portfólio</span></h2>
+                <p class="section-subtitle">Experiências profissionais de destaque e projetos publicados.</p>
+                
+                <div class="grid">
+                    <!-- Trabalho 1 -->
+                    <div class="portfolio-item card glass">
+                        <div class="portfolio-content">
+                            <h3>Software Developer</h3>
+                            <h4>MemoCash Soluções</h4>
+                            <span class="date">Março de 2026 - Presente</span>
+                            <p>Desenvolvimento Fullstack utilizando PHP (Laravel) e integrações com JavaScript (jQuery).</p>
+                        </div>
+                    </div>
+
+                    <!-- Trabalho 2 -->
+                    <div class="portfolio-item card glass">
+                        <div class="portfolio-content">
+                            <h3>Técnico de Suporte</h3>
+                            <h4>MemoCash Soluções</h4>
+                            <span class="date">Novembro de 2025 - Março de 2026</span>
+                            <p>Manutenção e suporte técnico de TI para infraestruturas e auxílio direto aos usuários finais com excelência de serviço.</p>
+                        </div>
+                    </div>
+
+                    <!-- Trabalho 3 -->
+                    <div class="portfolio-item card glass">
+                        <div class="portfolio-content">
+                            <h3>Administrador (Voluntário)</h3>
+                            <h4>Empty Closets Community Services</h4>
+                            <span class="date">2015 - 2026 (11 anos)</span>
+                            <p>Moderação, tomada de decisões em grupo e suporte na comunidade focada em auxiliar membros da comunidade LGBT+ e treinamento de equipe.</p>
+                        </div>
+                    </div>
+
+                    <!-- Publicação 1 -->
+                    <div class="portfolio-item card glass">
+                        <div class="portfolio-content">
+                            <h3>Publicação Acadêmica: Jogos Digitais</h3>
+                            <h4>Capítulo do Livro: </h4>
+                            <p>Os Jogos Digitais no contexto escolar: Revisão de literatura. Estudo em profundidade sobre impacto tecnológico no aprendizado.</p>
+                            <a href="https://www.researchgate.net/publication/361338620_OS_JOGOS_DIGITAIS_NO_CONTEXTO_ESCOLAR_REVISAO_DE_LITERATURA" target="_blank">Leia aqui!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CONTATO -->
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="highlight">Entre em Contato</span></h2>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info card glass">
+                        <h3>Vamos conversar!</h3>
+                        <p>Estou sempre aberto a discutir projetos envolvendo engenharia de software e inovações!</p>
+                        
+                        
+                        <div class="info-item">
+                            <strong>LinkedIn:</strong>
+                            <a href="https://www.linkedin.com/in/gabriel-gonçalves-ribeiro-silva-69a1b6172" target="_blank">Acessar Perfil</a>
+                        </div>
+
+                    </div>
+
+                    <!-- Formulário com validação via JavaScript -->
+                    <form id="contact-form" class="card glass">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo <span class="required">*</span></label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                            <span class="error-msg" id="error-nome">Por favor, insira seu nome.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                            <span class="error-msg" id="error-email">Por favor, insira um e-mail válido.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem <span class="required">*</span></label>
+                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?" required></textarea>
+                            <span class="error-msg" id="error-mensagem">A mensagem não pode ficar vazia.</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Sucesso (Exibido pelo JS) -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h2>Mensagem Enviada!</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Obrigado pelo seu contato! Recebi sua mensagem com sucesso e retornarei o mais breve possível.</p>
+                <div class="success-icon">✅</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
